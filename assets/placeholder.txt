@@ -1,0 +1,1 @@
+This folder stores static assets like profile images. Replace profile-placeholder.png with your photo named the same, or update index.html to reference your file.
