@@ -25,9 +25,15 @@ setTimeout(typeTick, 600);
 // Nav toggle for small screens
 const navToggle = document.getElementById('nav-toggle');
 const navLinks = document.getElementById('nav-links');
-if(navToggle){
+if(navToggle && navLinks){
   navToggle.addEventListener('click', ()=>{
-    navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+    navLinks.classList.toggle('active');
+  });
+  // Close nav when clicking on links
+  navLinks.querySelectorAll('a').forEach(link=>{
+    link.addEventListener('click',()=>{
+      navLinks.classList.remove('active');
+    });
   });
 }
 
